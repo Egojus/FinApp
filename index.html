@@ -1,0 +1,2045 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Фінанси" />
+  <meta name="theme-color" content="#0b1120" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <title>Особисті Фінанси</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --border: #263248;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --green: #10b981;
+      --red: #f43f5e;
+      --amber: #f59e0b;
+      --purple: #a855f7;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html {
+      background: var(--bg);
+      width: 100%;
+      max-width: 100vw;
+      overflow-x: hidden;
+      overscroll-behavior-x: none;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.4;
+      padding-bottom: 32px;
+      width: 100%;
+      max-width: 100vw;
+      overflow-x: hidden;
+      overscroll-behavior-x: none;
+      touch-action: pan-y;
+    }
+    .card, .forms-grid > *, .kpi-grid > *, .charts-grid > * { min-width: 0; max-width: 100%; }
+    input, select { min-width: 0; max-width: 100%; }
+    .chart-scroll-x { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; touch-action: pan-x pan-y; }
+    .chart-swipe-hint { display: none; font-size: 11px; color: var(--muted); text-align: right; margin-top: 4px; }
+    .assets-mobile-list { display: none; }
+    .asset-m-card {
+      background: rgba(30, 41, 59, 0.55); border: 1px solid var(--border); border-radius: 10px;
+      padding: 11px 12px; margin-bottom: 9px;
+    }
+    .asset-m-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+    .asset-m-name { font-weight: 700; font-size: 14.5px; color: var(--text); }
+    .asset-m-usd { font-weight: 700; font-size: 15px; color: var(--accent); white-space: nowrap; }
+    .asset-m-sub { font-size: 12px; color: var(--muted); margin-top: 3px; }
+    .asset-m-metrics {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px 10px;
+      margin-top: 8px; padding-top: 7px; border-top: 1px solid rgba(38,50,72,0.8); font-size: 12px;
+    }
+    .form-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
+    .form-grid-3 { display: grid; grid-template-columns: 1fr 1fr 78px; gap: 8px; margin-bottom: 8px; }
+    .form-grid-inf { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-bottom: 8px; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 10px 16px; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 10px; margin-bottom: 10px; padding-bottom: 10px; border-bottom: 1px solid var(--border);
+    }
+    .brand-row { display: flex; align-items: center; gap: 11px; }
+    .app-logo {
+      width: 40px; height: 40px; border-radius: 10px; flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4); border: 1px solid rgba(56,189,248,0.28);
+      object-fit: cover;
+    }
+    .brand h1 { font-size: 19px; font-weight: 700; letter-spacing: -0.02em; }
+    .brand p { font-size: 12px; color: var(--muted); }
+    .rate-pill {
+      display: flex; align-items: center; gap: 10px; background: var(--surface);
+      border: 1px solid var(--border); padding: 6px 12px; border-radius: 999px; font-size: 12.5px;
+    }
+    .btn {
+      background: var(--accent); color: #0b1120; border: none; border-radius: 9px;
+      padding: 9px 14px; font-weight: 600; font-size: 13.5px; cursor: pointer; transition: 0.15s;
+      min-height: 38px;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-sm { padding: 6px 10px; font-size: 12.5px; border-radius: 8px; min-height: 34px; }
+    .btn-ghost { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+
+    /* Main Nav Bar: 4 Tabs left + Prominent Action Buttons (Внести + Пошук) right */
+    .nav-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .tabs {
+      display: flex; gap: 7px; overflow-x: auto;
+      -webkit-overflow-scrolling: touch; scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      padding: 9px 15px; border-radius: 10px; font-weight: 600; font-size: 13.5px;
+      cursor: pointer; white-space: nowrap; flex-shrink: 0;
+    }
+    .tab.active { background: var(--accent); color: #0b1120; border-color: var(--accent); }
+
+    .quick-actions {
+      display: flex; gap: 8px; align-items: center;
+    }
+    .action-btn-add {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
+      border: none;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 13.5px;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.28);
+      white-space: nowrap;
+    }
+    .action-btn-add.active { box-shadow: 0 0 0 2px #fff, 0 4px 14px rgba(16,185,129,0.4); }
+    .action-btn-search {
+      background: var(--surface-2);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 13.5px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .action-btn-search.active { background: var(--accent); color: #0b1120; }
+
+    /* Mobile sticky bottom navigation */
+    .mobile-bottom-nav { display: none; }
+
+    .panel { display: none; }
+    .panel.active { display: block; }
+
+    /* Desktop 4x2 KPI grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 14px 16px;
+    }
+    .kpi-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 12px 14px;
+      min-height: 102px;
+    }
+    .kpi-label {
+      font-size: 11px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      min-height: 28px;
+      display: flex;
+      align-items: flex-start;
+      line-height: 1.25;
+    }
+    .kpi-main {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 2px 0 4px;
+    }
+    .kpi-value {
+      font-size: 22px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.35;
+      min-height: 18px;
+    }
+    .lfl-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 5px;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .lfl-up { background: rgba(16,185,129,0.16); color: #34d399; }
+    .lfl-down { background: rgba(244,63,94,0.16); color: #fb7185; }
+    .lfl-flat { background: rgba(148,163,184,0.16); color: #cbd5e1; }
+
+    .pos { color: var(--green); }
+    .neg { color: var(--red); }
+
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px;
+    }
+    .charts-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px; margin-bottom: 16px;
+    }
+    .card h3 { font-size: 15px; margin-bottom: 10px; font-weight: 600; }
+
+    .monthly-chart-wrap {
+      height: clamp(220px, 34vh, 330px);
+      position: relative;
+    }
+    .analytics-chart-wrap {
+      height: 270px;
+      position: relative;
+    }
+
+    .forms-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px;
+    }
+    .form-group { margin-bottom: 12px; }
+    label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 5px; }
+    input, select {
+      width: 100%; background: var(--bg); color: var(--text); border: 1px solid var(--border);
+      border-radius: 9px; padding: 10px 12px; font-size: 15px;
+    }
+    select:disabled { opacity: 0.45; cursor: not-allowed; }
+    input:focus, select:focus { outline: none; border-color: var(--accent); }
+
+    table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+    th, td { padding: 10px 10px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.03em; }
+    tfoot td { font-weight: 700; border-top: 2px solid var(--border); background: rgba(56,189,248,0.06); }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+    .assets-table { font-size: 15.5px; }
+    .assets-table th { font-size: 12.5px; padding: 13px 10px; }
+    .assets-table td { padding: 14px 10px; }
+
+    .rent-matrix th, .rent-matrix td { text-align: center; padding: 10px 6px; font-size: 13px; }
+    .rent-matrix td:first-child, .rent-matrix th:first-child { text-align: left; font-weight: 600; font-size: 14px; position: sticky; left: 0; background: var(--surface); }
+    .rent-ok { color: var(--green); font-weight: 600; }
+    .rent-miss { color: #475569; }
+
+    .bulk-row {
+      display: grid; grid-template-columns: 2fr 1.2fr 70px; gap: 10px; align-items: center;
+      padding: 9px 0; border-bottom: 1px solid var(--border);
+    }
+    .optional-toggle {
+      font-size: 13px; color: var(--accent); cursor: pointer; margin-bottom: 12px; display: inline-block;
+    }
+    .badge {
+      display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 12px; font-weight: 600;
+      background: rgba(16,185,129,0.15); color: var(--green);
+    }
+    .toast {
+      position: fixed; bottom: 78px; left: 16px; right: 16px; max-width: 420px; margin-left: auto;
+      background: var(--green); color: #052e16; padding: 12px 16px; border-radius: 10px;
+      font-weight: 600; font-size: 14px; box-shadow: 0 10px 25px rgba(0,0,0,0.45); display: none; z-index: 999;
+    }
+    .toast.error { background: var(--red); color: #fff; }
+    .loading { text-align: center; padding: 48px; color: var(--muted); }
+
+    @media (max-width: 1024px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    /* Native-feel Mobile App Layout (Phones <= 640px) */
+    @media (max-width: 640px) {
+      body { padding-bottom: 84px; }
+      .container { padding: 10px 10px; }
+      header { flex-direction: column; align-items: stretch; gap: 8px; margin-bottom: 10px; }
+      .brand h1 { font-size: 18px; }
+      .rate-pill { justify-content: space-between; width: 100%; font-size: 12px; padding: 6px 10px; }
+
+      /* Hide top tabs on phone, keep prominent quick-actions bar on top + bottom tab bar! */
+      .tabs { display: none; }
+      .nav-bar { margin-bottom: 10px; }
+      .quick-actions { width: 100%; display: grid; grid-template-columns: 1.5fr 1fr; gap: 8px; }
+      .action-btn-add, .action-btn-search { padding: 11px 12px; font-size: 14px; text-align: center; }
+
+      .mobile-bottom-nav {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        position: fixed;
+        bottom: 0; left: 0; right: 0;
+        background: rgba(17, 24, 39, 0.97);
+        backdrop-filter: blur(10px);
+        border-top: 1px solid var(--border);
+        padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+        z-index: 900;
+      }
+      .mob-tab {
+        background: none; border: none; color: var(--muted);
+        display: flex; flex-direction: column; align-items: center; gap: 2px;
+        font-size: 11px; font-weight: 600; padding: 4px 2px; cursor: pointer;
+      }
+      .mob-tab span.ico { font-size: 18px; line-height: 1.1; }
+      .mob-tab.active { color: var(--accent); }
+
+      .toolbar { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+      .toolbar select, .toolbar button { width: 100% !important; min-height: 40px; font-size: 13px; }
+      .toolbar .toolbar-refresh { grid-column: 1 / -1; }
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .kpi-card { padding: 10px 11px; min-height: 94px; }
+      .kpi-label { font-size: 10px; min-height: 24px; }
+      .kpi-value { font-size: 17px; }
+      .kpi-sub { font-size: 11px; }
+      .lfl-badge { font-size: 10px; padding: 1px 5px; }
+      .card { padding: 12px; }
+      .card h3 { font-size: 14px; }
+      .monthly-chart-wrap { height: 265px; min-width: 780px; }
+      .yearly-chart-wrap { height: 255px; min-width: 580px; }
+      .analytics-chart-wrap { height: 260px; }
+      .chart-swipe-hint { display: block; }
+      .charts-grid { grid-template-columns: 1fr; gap: 12px; }
+      .forms-grid { grid-template-columns: 1fr; }
+      .form-grid-2 { grid-template-columns: 1fr; }
+      .form-grid-3 { grid-template-columns: 1fr 86px; }
+      .form-grid-3 > input[type="month"] { grid-column: 1 / -1; }
+      .form-grid-inf { grid-template-columns: 1fr 1fr; }
+      .form-grid-inf > input[type="month"] { grid-column: 1 / -1; }
+      input, select { font-size: 16px; min-height: 44px; width: 100%; }
+      .btn { min-height: 44px; font-size: 14px; }
+      .assets-desktop-wrap { display: none; }
+      .assets-mobile-list { display: block; }
+      .bulk-row { grid-template-columns: 1fr 108px 44px; gap: 6px; }
+
+      /* Ensure 100% full-width controls & buttons on EVERY tab on mobile */
+      .panel .btn:not(.btn-sm) { width: 100% !important; max-width: none !important; }
+      #tab-dashboard #monthlyYearFilter,
+      #tab-analytics #dailyAvgYearFilter { width: 100% !important; }
+      #tab-analytics .rent-controls { width: 100%; display: grid !important; grid-template-columns: 1fr 1fr; gap: 8px; }
+      #tab-analytics .rent-controls > * { width: 100% !important; }
+      #tab-snapshot .snapshot-controls { width: 100% !important; max-width: none !important; display: grid !important; grid-template-columns: 1fr; gap: 8px; }
+      #tab-search .toolbar { grid-template-columns: 1fr; }
+      #tab-search #searchQuery, #tab-search #searchSource { width: 100% !important; min-width: 0 !important; }
+    }
+    body {
+      padding-top: env(safe-area-inset-top);
+    }
+    .lock-overlay {
+      position: fixed; inset: 0; background: var(--bg); z-index: 2000;
+      display: none; align-items: center; justify-content: center; padding: 20px;
+    }
+    .lock-overlay.show { display: flex; }
+    .lock-card {
+      width: 100%; max-width: 390px; background: var(--surface);
+      border: 1px solid var(--border); border-radius: 16px; padding: 24px 20px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+    }
+    .lock-head { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+    .lock-err { color: #fb7185; font-size: 13px; margin-bottom: 10px; display: none; }
+    .lock-btn-header {
+      background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
+      border-radius: 8px; padding: 6px 9px; font-size: 13px; cursor: pointer; min-height: 34px;
+    }
+  </style>
+</head>
+<body>
+  <div id="lockOverlay" class="lock-overlay">
+    <div class="lock-card">
+      <div class="lock-head">
+        <img class="app-logo" src="icon-192.png" alt="Лого" style="width:46px;height:46px;border-radius:12px;" />
+        <div>
+          <h2 style="font-size:18px;font-weight:700;">Особисті Фінанси</h2>
+          <p style="font-size:12.5px;color:var(--muted);">Підключення до твоєї Google Таблиці</p>
+        </div>
+      </div>
+      <div id="lockError" class="lock-err"></div>
+      <div class="form-group">
+        <label>Посилання Google Apps Script (закінчується на /exec)</label>
+        <input type="url" id="cfgApiUrl" placeholder="https://script.google.com/macros/s/.../exec" autocomplete="off" />
+      </div>
+      <div class="form-group">
+        <label>Твій PIN-код доступу</label>
+        <input type="password" id="cfgPin" placeholder="Введи PIN-код" inputmode="numeric" autocomplete="current-password" />
+      </div>
+      <button class="btn" style="width:100%;margin-top:4px;" onclick="saveConfigAndConnect()">🔓 Увійти та підключити</button>
+      <p style="font-size:11.5px;color:var(--muted);margin-top:12px;line-height:1.4;">
+        Посилання та PIN зберігаються тільки в пам'яті цього пристрою і нікуди не передаються, крім твоєї Google Таблиці.
+      </p>
+    </div>
+  </div>
+
+  <div class="container">
+    <header>
+      <div class="brand brand-row">
+        <img class="app-logo" src="data:image/png;base64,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" alt="Лого" />
+        <div>
+          <h1>Особисті Фінанси <span style="font-size:12px;color:var(--accent);font-weight:600;">v2.0</span></h1>
+          <p id="subtitle">Завантаження даних із Google Sheets...</p>
+        </div>
+      </div>
+      <div class="rate-pill">
+        <span id="ratesDisplay">USD: — · EUR: —</span>
+        <div style="display:flex;gap:6px;align-items:center;"><button class="btn btn-sm btn-ghost" onclick="syncRates()">🔄 Курс Monobank</button><button class="lock-btn-header" title="Налаштування доступу" onclick="openLockScreen()">🔐</button></div>
+      </div>
+    </header>
+
+    <!-- Navigation: 4 main tabs + 2 separated prominent action buttons -->
+    <nav class="nav-bar">
+      <div class="tabs">
+        <button class="tab active" data-tab="dashboard" onclick="switchTab('dashboard')">📊 Дашборд</button>
+        <button class="tab" data-tab="analytics" onclick="switchTab('analytics')">📈 Аналітика</button>
+        <button class="tab" data-tab="assets" onclick="switchTab('assets')">🏢 Активи</button>
+        <button class="tab" data-tab="snapshot" onclick="switchTab('snapshot')">📸 Зріз</button>
+      </div>
+      <div class="quick-actions">
+        <button class="action-btn-add" data-tab="entry" onclick="switchTab('entry')">➕ Внести дані</button>
+        <button class="action-btn-search" data-tab="search" onclick="switchTab('search')">🔎 Пошук</button>
+      </div>
+    </nav>
+
+    <div id="loadingBox" class="loading">⏳ Підтягую вашу фінансову базу...</div>
+
+    <!-- TAB 1: DASHBOARD -->
+    <section id="tab-dashboard" class="panel">
+      <div class="toolbar">
+        <select id="yearFilter" style="width:auto;padding:6px 10px;" onchange="onYearFilterChange('dash')"></select>
+        <select id="monthFilter" style="width:auto;padding:6px 10px;" onchange="onMonthFilterChange('dash')">
+          <option value="ALL">Увесь рік</option>
+        </select>
+        <button class="btn btn-sm btn-ghost currency-toggle-btn" onclick="toggleCurrency()">
+          💱 Валюта: USD
+        </button>
+        <button class="btn btn-sm btn-ghost inflation-toggle-btn" onclick="toggleInflation()">
+          📈 Номінальні
+        </button>
+        <button class="btn btn-sm btn-ghost toolbar-refresh" onclick="loadData()">🔄 Оновити</button>
+      </div>
+
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <div class="card">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+          <h3 id="monthlySectionTitle" style="margin:0;">📅 Помісячна динаміка</h3>
+          <select id="monthlyYearFilter" style="width:auto;padding:5px 10px;font-size:13px;" onchange="renderMonthlySection()">
+            <option value="2026">2026 рік</option>
+            <option value="2025">2025 рік</option>
+            <option value="2025+">2025 – 2026+</option>
+          </select>
+        </div>
+        <div class="chart-scroll-x">
+          <div class="monthly-chart-wrap">
+            <canvas id="monthlyChart"></canvas>
+          </div>
+        </div>
+        <div class="chart-swipe-hint">← гортай графік по місяцях →</div>
+      </div>
+    </section>
+
+    <!-- TAB 2: ANALYTICS (Yearly + Capital Structure + Rent Control + Passive Income + Monthly Table + 2027 Daily Avg) -->
+    <section id="tab-analytics" class="panel">
+      <div class="toolbar">
+        <select id="yearFilterA" style="width:auto;padding:6px 10px;" onchange="onYearFilterChange('analytics')"></select>
+        <select id="monthFilterA" style="width:auto;padding:6px 10px;" onchange="onMonthFilterChange('analytics')">
+          <option value="ALL">Увесь рік</option>
+        </select>
+        <button class="btn btn-sm btn-ghost currency-toggle-btn" onclick="toggleCurrency()">
+          💱 Валюта: USD
+        </button>
+        <button class="btn btn-sm btn-ghost inflation-toggle-btn" onclick="toggleInflation()">
+          📈 Номінальні
+        </button>
+        <button class="btn btn-sm btn-ghost toolbar-refresh" onclick="loadData()">🔄 Оновити</button>
+      </div>
+
+      <div class="charts-grid">
+        <div class="card">
+          <h3 id="yearlyChartTitle">Динаміка по роках: Дохід vs Витрати</h3>
+          <div class="chart-scroll-x">
+            <div class="analytics-chart-wrap yearly-chart-wrap"><canvas id="yearlyChart"></canvas></div>
+          </div>
+          <div class="chart-swipe-hint">← гортай по роках →</div>
+        </div>
+        <div class="card">
+          <h3 id="allocChartTitle">Структура капіталу</h3>
+          <div class="analytics-chart-wrap"><canvas id="allocChart"></canvas></div>
+        </div>
+      </div>
+
+      <!-- RENT CONTROL MATRIX (moved here right BEFORE Passive Income by Year!) -->
+      <div class="card" style="margin-bottom:16px;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;">
+          <h3 style="margin:0;">🔑 Контроль оренди по квартирах</h3>
+          <div class="rent-controls" style="display:flex;gap:8px;align-items:center;">
+            <button id="rentCurrencyBtn" class="btn btn-sm btn-ghost" onclick="toggleRentCurrency()">💱 Валюта: UAH</button>
+            <select id="rentMatrixYear" style="width:auto;padding:6px 10px;font-size:13px;" onchange="renderRentMatrix()">
+              <option value="2026">2026 рік</option>
+              <option value="2025">2025 рік</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="rent-matrix">
+            <thead>
+              <tr>
+                <th>Квартира</th>
+                <th>Січ</th><th>Лют</th><th>Бер</th><th>Кві</th><th>Тра</th><th>Чер</th>
+                <th>Лип</th><th>Сер</th><th>Вер</th><th>Жов</th><th>Лис</th><th>Гру</th>
+                <th>Разом</th>
+              </tr>
+            </thead>
+            <tbody id="rentMatrixBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:16px;">
+        <h3>Пасивний дохід по роках (Оренда + ОВДП / Депозити)</h3>
+        <div class="analytics-chart-wrap" style="height:230px;"><canvas id="passiveChart"></canvas></div>
+      </div>
+
+      <div class="card" style="margin-bottom:16px;">
+        <h3 id="monthlyTableTitle">📋 Помісячна таблиця доходів і витрат</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Місяць</th>
+                <th>Активний дохід</th>
+                <th>Пасивний дохід</th>
+                <th>Дохід разом</th>
+                <th>Витрати</th>
+                <th>Заощаджено</th>
+                <th>Фінсвобода %</th>
+              </tr>
+            </thead>
+            <tbody id="monthlyTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- DAILY AVERAGE SPENDING TABLE (from 2027+, with option to preview 2026) -->
+      <div class="card">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;">
+          <h3 style="margin:0;">📆 Середньоденні витрати помісячно</h3>
+          <select id="dailyAvgYearFilter" style="width:auto;padding:6px 10px;font-size:13px;" onchange="renderDailyAvgTable()">
+            <option value="2027">2027 рік (основний)</option>
+            <option value="2026">2026 рік (старт обліку)</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Місяць</th>
+                <th>Всього за день-логом</th>
+                <th>Днів із записами</th>
+                <th>Середнє / активний день</th>
+                <th>Середнє / календарний день</th>
+              </tr>
+            </thead>
+            <tbody id="dailyAvgBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: ASSETS (Renamed to «Активи») -->
+    <section id="tab-assets" class="panel">
+      <div class="card" style="margin-bottom:16px;">
+        <h3>🏢 Портфель активів, оцінка та чистий дохід</h3>
+        <div id="assetsMobileList" class="assets-mobile-list"></div>
+        <div class="table-wrap assets-desktop-wrap">
+          <table class="assets-table">
+            <thead>
+              <tr>
+                <th>Актив</th>
+                <th>Клас</th>
+                <th>Залишок</th>
+                <th>Оцінка (USD)</th>
+                <th>Вкладено (USD)</th>
+                <th>Дохід (вал)</th>
+                <th>Чистий дохід</th>
+                <th>Окупність</th>
+              </tr>
+            </thead>
+            <tbody id="assetsTableBody"></tbody>
+            <tfoot id="assetsTableFoot"></tfoot>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>➕ Додати новий актив / рахунок</h3>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-bottom:12px;">
+          <div>
+            <label>Короткий ID (англ.)</label>
+            <input type="text" id="naId" placeholder="Напр: DEPOSIT_USD" />
+          </div>
+          <div>
+            <label>Назва</label>
+            <input type="text" id="naName" placeholder="Депозит USD" />
+          </div>
+          <div>
+            <label>Клас активу</label>
+            <select id="naClass">
+              <option value="Cash">Готівка</option>
+              <option value="Cash_card">Банківські картки</option>
+              <option value="Fixed Income">ОВДП та Депозити</option>
+              <option value="Crypto">Крипта</option>
+              <option value="Real Estate">Нерухомість</option>
+              <option value="Vehicle">Авто</option>
+              <option value="Stocks / ETF">Акції / ETF</option>
+            </select>
+          </div>
+          <div>
+            <label>Ліквідність</label>
+            <select id="naLiq">
+              <option>Ліквідний</option>
+              <option>Неліквідний</option>
+            </select>
+          </div>
+          <div>
+            <label>Валюта</label>
+            <select id="naCur"><option>USD</option><option>UAH</option><option>EUR</option></select>
+          </div>
+          <div>
+            <label>Вкладено (USD)</label>
+            <input type="number" id="naInv" value="0" />
+          </div>
+        </div>
+        <button class="btn" style="width:100%;max-width:240px;" onclick="submitNewAsset()">Створити актив</button>
+      </div>
+    </section>
+
+    <!-- TAB 4: BULK MONTHLY SNAPSHOT -->
+    <section id="tab-snapshot" class="panel">
+      <div class="card">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;">
+          <div>
+            <h3 style="margin-bottom:4px;">📸 Зріз капіталу за місяць</h3>
+            <p style="font-size:13px;color:var(--muted);">
+              Підправ цифри, що змінилися, і натисни «Зберегти весь зріз».
+            </p>
+          </div>
+          <div class="snapshot-controls" style="display:flex;gap:8px;align-items:center;width:100%;max-width:340px;">
+            <input type="month" id="bulkPeriod" style="flex:1;" />
+            <button class="btn" onclick="submitBulkSnapshot()">💾 Зберегти</button>
+          </div>
+        </div>
+        <div id="bulkSnapshotList"></div>
+        <div style="margin-top:16px;">
+          <button class="btn" style="width:100%;max-width:280px;" onclick="submitBulkSnapshot()">💾 Зберегти весь зріз</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTION PANEL 1: DATA ENTRY -->
+    <section id="tab-entry" class="panel">
+      <div class="forms-grid">
+        <div class="card">
+          <h3>⚡ Швидка сума витрат за день</h3>
+          <p style="font-size:13px;color:var(--muted);margin-bottom:12px;">
+            Введи загальну суму за день — вона автоматично плюсується до витрат поточного місяця.
+          </p>
+          <div class="form-group">
+            <label>Дата</label>
+            <input type="date" id="deDate" />
+          </div>
+          <div class="form-group">
+            <label>Загальна сума за день (грн)</label>
+            <input type="number" id="deAmount" placeholder="Наприклад: 1450" inputmode="decimal" style="font-size:18px;font-weight:700;" />
+          </div>
+
+          <span class="optional-toggle" onclick="toggleDailyOptional()">▸ Додати категорію / коментар (опціонально, для 2027)</span>
+          <div id="dailyOptionalBox" style="display:none;">
+            <div class="form-group">
+              <label>Категорія</label>
+              <select id="deCategory">
+                <option>Щоденні</option>
+                <option>Їжа / Продукти</option>
+                <option>Авто / Транспорт</option>
+                <option>Житло / Комуналка</option>
+                <option>Здоров'я / Спорт</option>
+                <option>Родина / Діти</option>
+                <option>Дозвілля / Подорожі</option>
+                <option>Інше</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Коментар</label>
+              <input type="text" id="deNote" placeholder="Коротко за бажанням" />
+            </div>
+          </div>
+
+          <button class="btn" style="width:100%;" onclick="submitDailyExpense()">+ Додати до витрат місяця</button>
+        </div>
+
+        <div class="card">
+          <h3>🏢 Оренда, ОВДП, Депозит або Ремонт</h3>
+          <div class="form-group">
+            <label>Період (РРРР-ММ)</label>
+            <input type="month" id="afPeriod" />
+          </div>
+          <div class="form-group">
+            <label>Актив</label>
+            <select id="afAsset"></select>
+          </div>
+          <div class="form-group">
+            <label>Тип потоку</label>
+            <select id="afType">
+              <option>Оренда (+)</option>
+              <option>Купон ОВДП (+)</option>
+              <option>Відсотки депозит (+)</option>
+              <option>Утримання/Ремонт (-)</option>
+              <option>Покупка/CapEx (-)</option>
+            </select>
+          </div>
+          <div class="form-group" style="display:grid;grid-template-columns:2fr 1fr;gap:8px;">
+            <div>
+              <label>Сума</label>
+              <input type="number" id="afAmount" placeholder="15000" inputmode="decimal" />
+            </div>
+            <div>
+              <label>Валюта</label>
+              <select id="afCurrency">
+                <option>UAH</option><option>USD</option><option>EUR</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Коментар</label>
+            <input type="text" id="afNote" placeholder="Оренда за місяць / ремонт" />
+          </div>
+          <button class="btn" style="width:100%" onclick="submitAssetFlow()">Записати по активу</button>
+        </div>
+
+        <div class="card">
+          <h3>💰 Дохід місяця та подарунки</h3>
+          <div class="form-group">
+            <label>Основний дохід за місяць (замінити суму, грн)</label>
+            <div class="form-grid-2">
+              <input type="month" id="miPeriod" />
+              <input type="number" id="miAmount" placeholder="Сума UAH" inputmode="decimal" />
+            </div>
+            <button class="btn" style="width:100%;margin-bottom:16px;" onclick="submitMonthlyIncome()">Зберегти основний дохід</button>
+          </div>
+
+          <div class="form-group" style="padding-top:12px;border-top:1px solid var(--border);">
+            <label>🎁 Разовий дохід (подарунок / бонус / сторонній — доплюсується)</label>
+            <div class="form-grid-3">
+              <input type="month" id="eiPeriod" />
+              <input type="number" id="eiAmount" placeholder="Сума" inputmode="decimal" />
+              <select id="eiCurrency"><option>UAH</option><option>USD</option><option>EUR</option></select>
+            </div>
+            <input type="text" id="eiNote" placeholder="Напр.: Подарунок на ДН, премія, продаж" style="margin-bottom:8px;" />
+            <button class="btn btn-ghost" style="width:100%;margin-bottom:14px;border-color:rgba(16,185,129,0.45);color:#34d399;" onclick="submitExtraIncome()">➕ Доплюсувати разовий дохід</button>
+          </div>
+
+          <span class="optional-toggle" onclick="toggleInflationBox()">▸ Оновити місячну інфляцію % (опціонально)</span>
+          <div id="inflationOptionalBox" class="form-group" style="display:none;margin-top:6px;">
+            <label>Місячна інфляція % (UAH / USD)</label>
+            <div class="form-grid-inf">
+              <input type="month" id="infPeriod" />
+              <input type="number" step="0.1" id="infUah" placeholder="UAH %" />
+              <input type="number" step="0.1" id="infUsd" placeholder="USD %" />
+            </div>
+            <button class="btn btn-ghost" style="width:100%" onclick="submitInflation()">📈 Оновити інфляцію</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTION PANEL 2: SEARCH -->
+    <section id="tab-search" class="panel">
+      <div class="card">
+        <h3>🔎 Пошук по операціях, оренді та витратах</h3>
+        <div class="toolbar">
+          <input type="text" id="searchQuery" placeholder="Слово або рік (ремонт, Кв 51, 2025)..." oninput="renderSearch()" style="flex:1;min-width:180px;" />
+          <select id="searchSource" style="width:auto" onchange="renderSearch()">
+            <option value="all">Усі записи</option>
+            <option value="daily">Щоденні витрати</option>
+            <option value="assets">Оренда / ОВДП / Ремонти</option>
+          </select>
+        </div>
+        <div id="searchSummary" style="font-size:13.5px;color:var(--accent);margin-bottom:10px;font-weight:600;"></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Дата / Період</th>
+                <th>Джерело</th>
+                <th>Категорія / Актив</th>
+                <th>Сума</th>
+                <th>Коментар</th>
+              </tr>
+            </thead>
+            <tbody id="searchTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Mobile Bottom Navigation Bar (only visible on phones <= 640px) -->
+  <nav class="mobile-bottom-nav">
+    <button class="mob-tab active" data-tab="dashboard" onclick="switchTab('dashboard')">
+      <span class="ico">📊</span><span>Дашборд</span>
+    </button>
+    <button class="mob-tab" data-tab="analytics" onclick="switchTab('analytics')">
+      <span class="ico">📈</span><span>Аналітика</span>
+    </button>
+    <button class="mob-tab" data-tab="assets" onclick="switchTab('assets')">
+      <span class="ico">🏢</span><span>Активи</span>
+    </button>
+    <button class="mob-tab" data-tab="snapshot" onclick="switchTab('snapshot')">
+      <span class="ico">📸</span><span>Зріз</span>
+    </button>
+  </nav>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    // --- Standalone PWA API Bridge (GitHub Pages -> Google Apps Script) ---
+    const LS_URL_KEY = 'pf_api_url_v2';
+    const LS_PIN_KEY = 'pf_api_pin_v2';
+
+    function getApiConfig() {
+      return {
+        url: (localStorage.getItem(LS_URL_KEY) || '').trim(),
+        pin: (localStorage.getItem(LS_PIN_KEY) || '').trim(),
+      };
+    }
+
+    function openLockScreen(errMsg) {
+      const cfg = getApiConfig();
+      document.getElementById('cfgApiUrl').value = cfg.url;
+      document.getElementById('cfgPin').value = cfg.pin;
+      const errEl = document.getElementById('lockError');
+      if (errMsg) {
+        errEl.textContent = errMsg;
+        errEl.style.display = 'block';
+      } else {
+        errEl.style.display = 'none';
+      }
+      document.getElementById('lockOverlay').classList.add('show');
+    }
+
+    function closeLockScreen() {
+      document.getElementById('lockOverlay').classList.remove('show');
+    }
+
+    function saveConfigAndConnect() {
+      const url = (document.getElementById('cfgApiUrl').value || '').trim();
+      const pin = (document.getElementById('cfgPin').value || '').trim();
+      if (!url || !url.startsWith('https://script.google.com/')) {
+        openLockScreen('Встав повне посилання Google Apps Script (починається з https://script.google.com/...)');
+        return;
+      }
+      if (!pin) {
+        openLockScreen('Введи свій PIN-код доступу.');
+        return;
+      }
+      localStorage.setItem(LS_URL_KEY, url);
+      localStorage.setItem(LS_PIN_KEY, pin);
+      closeLockScreen();
+      document.getElementById('loadingBox').style.display = 'block';
+      document.getElementById('loadingBox').textContent = '⏳ Підключаюся до Google Таблиці...';
+      loadData();
+    }
+
+    async function callGasApi(action, payload) {
+      const cfg = getApiConfig();
+      if (!cfg.url || !cfg.pin) {
+        openLockScreen();
+        throw new Error('Потрібне підключення');
+      }
+      const resp = await fetch(cfg.url, {
+        method: 'POST',
+        redirect: 'follow',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ action: action, pin: cfg.pin, payload: payload || {} }),
+      });
+      if (!resp.ok) {
+        throw new Error('Помилка з\'єднання (HTTP ' + resp.status + '). Перевір налаштування доступу в Apps Script.');
+      }
+      const json = await resp.json();
+      if (!json.ok) {
+        if (json.authError) {
+          openLockScreen(json.error || 'Невірний PIN-код');
+        }
+        throw new Error(json.error || 'Помилка сервера');
+      }
+      return json.data;
+    }
+
+    // Transparent google.script.run shim for standalone GitHub Pages PWA
+    if (typeof window.google === 'undefined' || !window.google.script) {
+      window.google = {
+        script: {
+          run: {
+            withSuccessHandler(onSuccess) {
+              const runner = {
+                _ok: onSuccess,
+                _err: (e) => showToast(e.message || String(e), true),
+                withFailureHandler(onFailure) {
+                  this._err = onFailure;
+                  return this;
+                },
+              };
+              const actions = [
+                'getDashboardData', 'addDailyExpense', 'addAssetCashflow',
+                'upsertMonthlyIncome', 'addExtraIncome', 'saveBulkNetWorthSnapshot',
+                'addNewAsset', 'syncMonobankRates', 'updateMonthlyInflation'
+              ];
+              actions.forEach(act => {
+                runner[act] = function (payload) {
+                  callGasApi(act, payload).then(res => {
+                    if (runner._ok) runner._ok(res);
+                  }).catch(err => {
+                    if (runner._err) runner._err(err);
+                  });
+                };
+              });
+              return runner;
+            }
+          }
+        }
+      };
+    }
+
+    const MONTHS_FULL = [
+      'Січень', 'Лютий', 'Березень', 'Квітень', 'Травень', 'Червень',
+      'Липень', 'Серпень', 'Вересень', 'Жовтень', 'Листопад', 'Грудень'
+    ];
+    const MONTHS_SHORT = ['Січ','Лют','Бер','Кві','Тра','Чер','Лип','Сер','Вер','Жов','Лис','Гру'];
+
+    const ASSET_CLASS_UK = {
+      'Cash': 'Готівка',
+      'Cash_card': 'Банківські картки',
+      'Fixed Income': 'ОВДП та Депозити',
+      'Crypto': 'Крипта',
+      'Real Estate': 'Нерухомість',
+      'Vehicle': 'Авто',
+      'Stocks / ETF': 'Акції / ETF',
+      'Stocks': 'Акції',
+    };
+    function translateClass(cls) {
+      return ASSET_CLASS_UK[cls] || cls;
+    }
+
+    let APP_DATA = null;
+    let USE_REAL_INFLATION = false;
+    let DISPLAY_CURRENCY = 'USD';
+    let RENT_CURRENCY = 'UAH';
+    let INITIALIZED_FILTERS = false;
+    const CHARTS = {};
+
+    function fmtMoney(n, forceCurrency) {
+      const cur = forceCurrency || DISPLAY_CURRENCY;
+      const num = Math.round(n || 0);
+      const sign = num < 0 ? '-' : '';
+      const val = Math.abs(num).toLocaleString('uk-UA');
+      return cur === 'UAH' ? sign + val + ' ₴' : sign + '$' + val;
+    }
+    function fmtUsd(n) {
+      const num = Math.round(n || 0);
+      return (num < 0 ? '-' : '') + '$' + Math.abs(num).toLocaleString('uk-UA');
+    }
+    function fmtUah(n) { return Math.round(n || 0).toLocaleString('uk-UA') + ' ₴'; }
+    function monthNameFull(mNum) { return MONTHS_FULL[(mNum || 1) - 1] || String(mNum); }
+    function monthNameShort(mNum) { return MONTHS_SHORT[(mNum || 1) - 1] || String(mNum); }
+
+    function lflBadge(curr, prev, invertGood) {
+      if (prev === null || prev === undefined || prev === 0) {
+        return '<span class="lfl-badge lfl-flat">LFL: н/д</span>';
+      }
+      const pct = ((curr - prev) / Math.abs(prev)) * 100;
+      const sign = pct >= 0 ? '+' : '';
+      const arrow = pct > 0.05 ? '▲' : (pct < -0.05 ? '▼' : '•');
+      let cls = 'lfl-flat';
+      if (pct > 0.05) cls = invertGood ? 'lfl-down' : 'lfl-up';
+      else if (pct < -0.05) cls = invertGood ? 'lfl-up' : 'lfl-down';
+      return `<span class="lfl-badge ${cls}">${arrow} ${sign}${pct.toFixed(1)}% LFL</span>`;
+    }
+
+    function lflDiffBadge(curr, prev, suffix) {
+      if (prev === null || prev === undefined) {
+        return '<span class="lfl-badge lfl-flat">LFL: н/д</span>';
+      }
+      const diff = curr - prev;
+      const sign = diff >= 0 ? '+' : '';
+      const arrow = diff > 0.05 ? '▲' : (diff < -0.05 ? '▼' : '•');
+      const cls = diff > 0.05 ? 'lfl-up' : (diff < -0.05 ? 'lfl-down' : 'lfl-flat');
+      return `<span class="lfl-badge ${cls}">${arrow} ${sign}${diff.toFixed(1)} ${suffix} LFL</span>`;
+    }
+
+    function showToast(msg, isError) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.className = 'toast' + (isError ? ' error' : '');
+      el.style.display = 'block';
+      setTimeout(() => { el.style.display = 'none'; }, 3500);
+    }
+
+    function switchTab(name) {
+      document.querySelectorAll('[data-tab]').forEach(el => {
+        el.classList.toggle('active', el.dataset.tab === name);
+      });
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      const target = document.getElementById('tab-' + name);
+      if (target) target.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      if (name === 'analytics') {
+        renderAnalyticsCharts();
+        renderRentMatrix();
+        renderDailyAvgTable();
+      }
+      if (name === 'dashboard') renderMonthlySection();
+    }
+
+    function toggleDailyOptional() {
+      const box = document.getElementById('dailyOptionalBox');
+      box.style.display = box.style.display === 'none' ? 'block' : 'none';
+    }
+
+    function toggleInflationBox() {
+      const box = document.getElementById('inflationOptionalBox');
+      box.style.display = box.style.display === 'none' ? 'block' : 'none';
+    }
+
+    function toggleCurrency() {
+      DISPLAY_CURRENCY = DISPLAY_CURRENCY === 'USD' ? 'UAH' : 'USD';
+      document.querySelectorAll('.currency-toggle-btn').forEach(b => {
+        b.textContent = `💱 Валюта: ${DISPLAY_CURRENCY}`;
+      });
+      renderAllViews();
+    }
+
+    function toggleRentCurrency() {
+      RENT_CURRENCY = RENT_CURRENCY === 'UAH' ? 'USD' : 'UAH';
+      document.getElementById('rentCurrencyBtn').textContent = `💱 Валюта: ${RENT_CURRENCY}`;
+      renderRentMatrix();
+    }
+
+    function toggleInflation() {
+      USE_REAL_INFLATION = !USE_REAL_INFLATION;
+      const txt = USE_REAL_INFLATION ? '📈 З інфляцією' : '📈 Номінальні';
+      document.querySelectorAll('.inflation-toggle-btn').forEach(b => { b.textContent = txt; });
+      renderAllViews();
+    }
+
+    function loadData() {
+      google.script.run
+        .withSuccessHandler(onDataLoaded)
+        .withFailureHandler(err => showToast(err.message || String(err), true))
+        .getDashboardData();
+    }
+
+    function onDataLoaded(data) {
+      APP_DATA = data;
+      document.getElementById('loadingBox').style.display = 'none';
+      if (!document.querySelector('.panel.active')) {
+        document.getElementById('tab-dashboard').classList.add('active');
+      }
+
+      const m = data.latestMacro;
+      document.getElementById('ratesDisplay').textContent =
+        `USD: ${m.usd.toFixed(2)} · EUR: ${m.eur.toFixed(2)}`;
+      document.getElementById('subtitle').textContent =
+        `Зріз капіталу: ${data.latestSnapshot.period || '—'} · Курс за: ${m.period}`;
+
+      document.getElementById('deDate').value = data.today;
+      document.getElementById('afPeriod').value = data.currentPeriod;
+      document.getElementById('miPeriod').value = data.currentPeriod;
+      document.getElementById('eiPeriod').value = data.currentPeriod;
+      document.getElementById('infPeriod').value = data.currentPeriod;
+      document.getElementById('bulkPeriod').value = data.currentPeriod;
+
+      const yearSet = new Set(data.yearly.map(y => y.year));
+      if (data.currentYear) yearSet.add(data.currentYear);
+      const yearsDesc = Array.from(yearSet).sort().reverse();
+      const prevYearSelection = document.getElementById('yearFilter').value;
+      ['yearFilter', 'yearFilterA'].forEach(selId => {
+        const yf = document.getElementById(selId);
+        yf.innerHTML = '';
+        yearsDesc.forEach(y => {
+          const opt = document.createElement('option');
+          opt.value = y;
+          opt.textContent = y + ' рік' + (y === data.currentYear ? ' (поточний)' : '');
+          yf.appendChild(opt);
+        });
+        yf.add(new Option('Усі роки', 'ALL'));
+      });
+
+      const defaultYear = !INITIALIZED_FILTERS
+        ? (yearsDesc.includes(data.currentYear) ? data.currentYear : (yearsDesc[0] || 'ALL'))
+        : (yearsDesc.includes(prevYearSelection) || prevYearSelection === 'ALL' ? prevYearSelection : data.currentYear);
+
+      document.getElementById('yearFilter').value = defaultYear;
+      document.getElementById('yearFilterA').value = defaultYear;
+
+      // Помісячний фільтр (автоматично додає кожен новий рік)
+      const myf = document.getElementById('monthlyYearFilter');
+      const prevMyf = myf.value;
+      myf.innerHTML = '';
+      const modernYears = yearsDesc.filter(y => parseInt(y, 10) >= 2025);
+      modernYears.forEach(y => myf.add(new Option(y + ' рік', y)));
+      myf.add(new Option('2025 – ' + (modernYears[0] || data.currentYear || '2026') + ' (разом)', '2025+'));
+      myf.value = (INITIALIZED_FILTERS && prevMyf && Array.from(myf.options).some(o => o.value === prevMyf))
+        ? prevMyf
+        : (modernYears.includes(data.currentYear) ? data.currentYear : '2025+');
+
+      // Фільтр років для матриці оренди (автоматично додає новий рік)
+      const rentYearSet = new Set(modernYears);
+      (data.assetFlows || []).forEach(f => { if (f.year) rentYearSet.add(f.year); });
+      const rentYearsDesc = Array.from(rentYearSet).sort().reverse();
+      const rmy = document.getElementById('rentMatrixYear');
+      const prevRmy = rmy.value;
+      rmy.innerHTML = '';
+      rentYearsDesc.forEach(y => rmy.add(new Option(y + ' рік', y)));
+      rmy.value = (INITIALIZED_FILTERS && prevRmy && Array.from(rmy.options).some(o => o.value === prevRmy))
+        ? prevRmy
+        : (rentYearsDesc.includes(data.currentYear) ? data.currentYear : (rentYearsDesc[0] || '2026'));
+
+      // Фільтр років для таблиці середньоденних витрат (з 2027+, автооновлення щороку)
+      const dailyYearSet = new Set(['2027', '2026']);
+      if (data.currentYear && parseInt(data.currentYear, 10) >= 2026) dailyYearSet.add(data.currentYear);
+      (data.dailyAverages || []).forEach(d => { if (d.year) dailyYearSet.add(d.year); });
+      const dailyYearsDesc = Array.from(dailyYearSet).sort().reverse();
+      const dayf = document.getElementById('dailyAvgYearFilter');
+      const prevDayf = dayf.value;
+      dayf.innerHTML = '';
+      dailyYearsDesc.forEach(y => {
+        const suffix = y === '2026' ? ' (старт обліку)' : (y === data.currentYear ? ' (поточний)' : '');
+        dayf.add(new Option(y + ' рік' + suffix, y));
+      });
+      const defaultDailyYear = (parseInt(data.currentYear || '2026', 10) >= 2027) ? data.currentYear : '2027';
+      dayf.value = (INITIALIZED_FILTERS && prevDayf && Array.from(dayf.options).some(o => o.value === prevDayf))
+        ? prevDayf
+        : defaultDailyYear;
+
+      INITIALIZED_FILTERS = true;
+
+      const afSel = document.getElementById('afAsset');
+      afSel.innerHTML = '';
+      data.assets.forEach(a => afSel.add(new Option(`${a.name} (${a.id})`, a.id)));
+
+      populateMonthFilters();
+      renderAllViews();
+      renderAssets();
+      renderBulkSnapshot();
+      renderSearch();
+    }
+
+    function onYearFilterChange(source) {
+      const val = document.getElementById(source === 'dash' ? 'yearFilter' : 'yearFilterA').value;
+      document.getElementById('yearFilter').value = val;
+      document.getElementById('yearFilterA').value = val;
+      populateMonthFilters();
+      const myf = document.getElementById('monthlyYearFilter');
+      if (val !== 'ALL' && parseInt(val, 10) >= 2025 && Array.from(myf.options).some(o => o.value === val)) {
+        myf.value = val;
+      }
+      renderAllViews();
+    }
+
+    function onMonthFilterChange(source) {
+      const val = document.getElementById(source === 'dash' ? 'monthFilter' : 'monthFilterA').value;
+      document.getElementById('monthFilter').value = val;
+      document.getElementById('monthFilterA').value = val;
+      renderAllViews();
+    }
+
+    function populateMonthFilters() {
+      const y = document.getElementById('yearFilter').value;
+      const prevMonth = document.getElementById('monthFilter').value;
+      const isAllowed = y !== 'ALL' && parseInt(y, 10) >= 2025;
+      const availableMonths = isAllowed
+        ? APP_DATA.monthlyCashflow.filter(m => m.year === y).map(m => m.month).sort((a, b) => a - b)
+        : [];
+
+      ['monthFilter', 'monthFilterA'].forEach(selId => {
+        const mf = document.getElementById(selId);
+        mf.innerHTML = '<option value="ALL">Увесь рік</option>';
+        mf.disabled = !isAllowed;
+        mf.title = isAllowed ? '' : 'Вибір місяця доступний тільки з 2025 року';
+        availableMonths.forEach(mNum => mf.add(new Option(monthNameFull(mNum), String(mNum))));
+        if (isAllowed && prevMonth && Array.from(mf.options).some(o => o.value === prevMonth)) {
+          mf.value = prevMonth;
+        }
+      });
+    }
+
+    function getVal(obj, fieldBase) {
+      if (fieldBase === 'passive') {
+        if (DISPLAY_CURRENCY === 'UAH') {
+          return USE_REAL_INFLATION ? (obj.passiveRealUah ?? obj.passiveUah ?? 0) : (obj.passiveUah || 0);
+        }
+        return USE_REAL_INFLATION ? (obj.passiveRealUsd ?? obj.passiveUsd ?? 0) : (obj.passiveUsd || 0);
+      }
+      if (DISPLAY_CURRENCY === 'UAH') {
+        return USE_REAL_INFLATION ? (obj[fieldBase + 'RealUah'] ?? obj[fieldBase + 'Uah'] ?? 0) : (obj[fieldBase + 'Uah'] || 0);
+      }
+      return USE_REAL_INFLATION ? (obj[fieldBase + 'RealUsd'] ?? obj[fieldBase + 'Usd'] ?? 0) : (obj[fieldBase + 'Usd'] || 0);
+    }
+
+    function sumMonths(list) {
+      let inc = 0, exp = 0, pass = 0, expUsd = 0, passUsd = 0;
+      list.forEach(m => {
+        inc += getVal(m, 'inc');
+        exp += getVal(m, 'exp');
+        pass += getVal(m, 'passive');
+        expUsd += m.expUsd || 0;
+        passUsd += m.passiveUsd || 0;
+      });
+      const cnt = list.length;
+      return {
+        months: cnt,
+        inc: inc,
+        exp: exp,
+        saved: inc - exp,
+        pass: pass,
+        avgExp: cnt > 0 ? exp / cnt : 0,
+        avgExpUsd: cnt > 0 ? expUsd / cnt : 0,
+        freedomPct: expUsd > 0 ? (passUsd / expUsd) * 100 : 0,
+      };
+    }
+
+    function renderAllViews() {
+      if (!APP_DATA) return;
+      renderKPIs();
+      renderMonthlySection();
+      renderAnalyticsCharts();
+      renderRentMatrix();
+      renderDailyAvgTable();
+    }
+
+    function renderKPIs() {
+      const selectedYear = document.getElementById('yearFilter').value;
+      const selectedMonthStr = document.getElementById('monthFilter').value;
+      const selectedMonth = (!document.getElementById('monthFilter').disabled && selectedMonthStr !== 'ALL')
+        ? parseInt(selectedMonthStr, 10)
+        : null;
+
+      let currMonths = [];
+      let prevMonths = [];
+      let periodLabel = 'Усі роки';
+      let prevYearStr = null;
+
+      if (selectedYear === 'ALL') {
+        currMonths = APP_DATA.monthlyCashflow;
+      } else {
+        prevYearStr = String(parseInt(selectedYear, 10) - 1);
+        if (selectedMonth !== null) {
+          currMonths = APP_DATA.monthlyCashflow.filter(m => m.year === selectedYear && m.month === selectedMonth);
+          prevMonths = APP_DATA.monthlyCashflow.filter(m => m.year === prevYearStr && m.month === selectedMonth);
+          periodLabel = `${monthNameFull(selectedMonth)} ${selectedYear}`;
+        } else {
+          currMonths = APP_DATA.monthlyCashflow.filter(m => m.year === selectedYear);
+          const activeMonthNums = new Set(currMonths.map(m => m.month));
+          prevMonths = APP_DATA.monthlyCashflow.filter(m => m.year === prevYearStr && activeMonthNums.has(m.month));
+          periodLabel = `${selectedYear} рік`;
+        }
+      }
+
+      const curr = sumMonths(currMonths);
+      const prev = prevMonths.length ? sumMonths(prevMonths) : null;
+
+      const snap = APP_DATA.latestSnapshot;
+      const rate = (snap && snap.rateUsd) || APP_DATA.latestMacro.usd || 45.4;
+      const nwUsd = snap ? (USE_REAL_INFLATION ? (snap.totalRealUsd || snap.totalUsd) : snap.totalUsd) : 0;
+      const liqUsd = snap ? snap.liquidUsd : 0;
+      const nwDisplay = DISPLAY_CURRENCY === 'UAH' ? nwUsd * rate : nwUsd;
+      const liqDisplay = DISPLAY_CURRENCY === 'UAH' ? liqUsd * rate : liqUsd;
+      const liqShare = nwUsd > 0 ? Math.round((liqUsd / nwUsd) * 100) : 0;
+
+      const runwayCurr = (liqUsd > 0 && curr.avgExpUsd > 0) ? (liqUsd / curr.avgExpUsd) : null;
+      const runwayPrev = (liqUsd > 0 && prev && prev.avgExpUsd > 0) ? (liqUsd / prev.avgExpUsd) : null;
+      const savingsRate = curr.inc > 0 ? (curr.saved / curr.inc) * 100 : 0;
+
+      document.getElementById('kpiGrid').innerHTML = `
+        <div class="card kpi-card">
+          <div class="kpi-label">Чистий капітал</div>
+          <div class="kpi-main"><span class="kpi-value">${fmtMoney(nwDisplay)}</span></div>
+          <div class="kpi-sub">Усі активи (${snap && snap.period ? snap.period : '—'})</div>
+        </div>
+
+        <div class="card kpi-card">
+          <div class="kpi-label">Ліквідний капітал</div>
+          <div class="kpi-main"><span class="kpi-value" style="color:var(--accent)">${fmtMoney(liqDisplay)}</span></div>
+          <div class="kpi-sub"><b>${liqShare}%</b> від капіталу</div>
+        </div>
+
+        <div class="card kpi-card">
+          <div class="kpi-label">Дохід (${periodLabel})</div>
+          <div class="kpi-main">
+            <span class="kpi-value pos">${fmtMoney(curr.inc)}</span>
+            ${lflBadge(curr.inc, prev ? prev.inc : null, false)}
+          </div>
+          <div class="kpi-sub">${prev ? `LFL ${prevYearStr}: ${fmtMoney(prev.inc)}` : 'Активний дохід'}</div>
+        </div>
+
+        <div class="card kpi-card">
+          <div class="kpi-label">Заощаджено (${periodLabel})</div>
+          <div class="kpi-main">
+            <span class="kpi-value ${curr.saved >= 0 ? 'pos' : 'neg'}">${fmtMoney(curr.saved)}</span>
+            ${lflBadge(curr.saved, prev ? prev.saved : null, false)}
+          </div>
+          <div class="kpi-sub">Норма: <b>${savingsRate.toFixed(1)}%</b></div>
+        </div>
+
+        <div class="card kpi-card">
+          <div class="kpi-label">Витрати (${periodLabel})</div>
+          <div class="kpi-main">
+            <span class="kpi-value neg">${fmtMoney(curr.exp)}</span>
+            ${lflBadge(curr.exp, prev ? prev.exp : null, true)}
+          </div>
+          <div class="kpi-sub">${prev ? `LFL ${prevYearStr}: ${fmtMoney(prev.exp)}` : 'Сумарні витрати'}</div>
+        </div>
+
+        <div class="card kpi-card">
+          <div class="kpi-label">Середні витрати / міс.</div>
+          <div class="kpi-main">
+            <span class="kpi-value neg">${fmtMoney(curr.avgExp)}</span>
+            ${lflBadge(curr.avgExp, prev ? prev.avgExp : null, true)}
+          </div>
+          <div class="kpi-sub">${prev ? `LFL ${prevYearStr}: ${fmtMoney(prev.avgExp)}` : `За ${curr.months} міс.`}</div>
+        </div>
+
+        <div class="card kpi-card">
+          <div class="kpi-label">Подушка безпеки</div>
+          <div class="kpi-main">
+            <span class="kpi-value" style="color:var(--accent)">${runwayCurr !== null ? runwayCurr.toFixed(1) + ' міс.' : '—'}</span>
+            ${runwayCurr !== null ? lflDiffBadge(runwayCurr, runwayPrev, 'міс.') : ''}
+          </div>
+          <div class="kpi-sub">Кеш / витрати на місяць</div>
+        </div>
+
+        <div class="card kpi-card">
+          <div class="kpi-label">Пасивний дохід і Фінсвобода</div>
+          <div class="kpi-main">
+            <span class="kpi-value" style="color:var(--amber)">${fmtMoney(curr.pass)}</span>
+            ${lflBadge(curr.pass, prev ? prev.pass : null, false)}
+          </div>
+          <div class="kpi-sub">Свобода: <b style="color:var(--purple)">${curr.freedomPct.toFixed(1)}%</b> ${lflDiffBadge(curr.freedomPct, prev ? prev.freedomPct : null, 'в.п.')}</div>
+        </div>
+      `;
+    }
+
+    function renderMonthlySection() {
+      if (!APP_DATA) return;
+      const mode = document.getElementById('monthlyYearFilter').value;
+      const isMultiYear = mode === '2025+';
+      const list = APP_DATA.monthlyCashflow.filter(m => {
+        if (isMultiYear) return parseInt(m.year, 10) >= 2025;
+        return m.year === mode;
+      });
+
+      document.getElementById('monthlySectionTitle').textContent = isMultiYear
+        ? '📅 Помісячна динаміка (2025–2026+): Дохід vs Витрати'
+        : `📅 Помісячна динаміка за ${mode} рік`;
+
+      document.getElementById('monthlyTableTitle').textContent = isMultiYear
+        ? '📋 Помісячна таблиця доходів і витрат (2025–2026+)'
+        : `📋 Помісячна таблиця доходів і витрат за ${mode} рік`;
+
+      const chartLabels = list.map(m =>
+        isMultiYear ? [monthNameShort(m.month), m.year] : monthNameShort(m.month)
+      );
+
+      const activeArr = list.map(m => Math.round(getVal(m, 'inc')));
+      const passiveArr = list.map(m => Math.round(getVal(m, 'passive')));
+      const expArr = list.map(m => Math.round(getVal(m, 'exp')));
+      const expPctArr = list.map((m, idx) => {
+        const totInc = activeArr[idx] + passiveArr[idx];
+        return totInc > 0 ? Math.round((expArr[idx] / totInc) * 100) : null;
+      });
+
+      drawChart('monthlyChart', 'bar', {
+        labels: chartLabels,
+        datasets: [
+          {
+            label: `Активний дохід (${DISPLAY_CURRENCY})`,
+            data: activeArr,
+            backgroundColor: '#10b981',
+            stack: 'income',
+            borderRadius: { bottomLeft: 4, bottomRight: 4 },
+          },
+          {
+            label: `Пасивний дохід (${DISPLAY_CURRENCY})`,
+            data: passiveArr,
+            backgroundColor: '#f59e0b',
+            stack: 'income',
+            borderRadius: { topLeft: 4, topRight: 4 },
+          },
+          {
+            label: `Витрати (${DISPLAY_CURRENCY})`,
+            data: expArr,
+            backgroundColor: '#f43f5e',
+            stack: 'expenses',
+            borderRadius: 4,
+          },
+        ],
+      }, { isStacked: true, expensePcts: expPctArr, showIncomeSplit: true });
+
+      const tbody = document.getElementById('monthlyTableBody');
+      tbody.innerHTML = list.slice().reverse().map(m => {
+        const inc = getVal(m, 'inc');
+        const pass = getVal(m, 'passive');
+        const totalInc = inc + pass;
+        const exp = getVal(m, 'exp');
+        const sav = inc - exp;
+        const cov = m.expUsd > 0 ? (m.passiveUsd / m.expUsd) * 100 : 0;
+        const label = isMultiYear ? `${monthNameFull(m.month)} ${m.year}` : monthNameFull(m.month);
+        return `
+          <tr>
+            <td><b>${label}</b></td>
+            <td class="pos">${fmtMoney(inc)}</td>
+            <td style="color:var(--amber)">${fmtMoney(pass)}</td>
+            <td><b>${fmtMoney(totalInc)}</b></td>
+            <td class="neg">${fmtMoney(exp)}</td>
+            <td class="${sav >= 0 ? 'pos' : 'neg'}">${fmtMoney(sav)}</td>
+            <td><span class="badge">${cov.toFixed(1)}%</span></td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderAnalyticsCharts() {
+      if (!APP_DATA) return;
+      document.getElementById('yearlyChartTitle').textContent =
+        `Динаміка по роках: ${USE_REAL_INFLATION ? 'Реальні' : 'Номінальні'} ${DISPLAY_CURRENCY}`;
+      document.getElementById('allocChartTitle').textContent =
+        `Структура капіталу (${DISPLAY_CURRENCY})`;
+
+      const cfYears = APP_DATA.yearly.filter(y => parseInt(y.year, 10) >= 2020 && (y.incUsd > 0 || y.expUsd > 0 || y.passiveUsd > 0));
+      const yActiveArr = cfYears.map(y => Math.round(getVal(y, 'inc')));
+      const yPassiveArr = cfYears.map(y => Math.round(getVal(y, 'passive')));
+      const yExpArr = cfYears.map(y => Math.round(getVal(y, 'exp')));
+      const yExpPctArr = cfYears.map((y, idx) => {
+        const totInc = yActiveArr[idx] + yPassiveArr[idx];
+        return totInc > 0 ? Math.round((yExpArr[idx] / totInc) * 100) : null;
+      });
+      drawChart('yearlyChart', 'bar', {
+        labels: cfYears.map(y => y.year),
+        datasets: [
+          {
+            label: `Активний дохід (${DISPLAY_CURRENCY})`,
+            data: yActiveArr,
+            backgroundColor: '#10b981',
+            stack: 'income',
+            borderRadius: { bottomLeft: 4, bottomRight: 4 },
+          },
+          {
+            label: `Пасивний дохід (${DISPLAY_CURRENCY})`,
+            data: yPassiveArr,
+            backgroundColor: '#f59e0b',
+            stack: 'income',
+            borderRadius: { topLeft: 4, topRight: 4 },
+          },
+          {
+            label: `Витрати (${DISPLAY_CURRENCY})`,
+            data: yExpArr,
+            backgroundColor: '#f43f5e',
+            stack: 'expenses',
+            borderRadius: 4,
+          },
+        ],
+      }, { isStacked: true, expensePcts: yExpPctArr, showIncomeSplit: true });
+
+      // Capital Structure respects DISPLAY_CURRENCY (USD / UAH), sorted by share, with % directly on slices + legend
+      const rate = (APP_DATA.latestSnapshot && APP_DATA.latestSnapshot.rateUsd) || APP_DATA.latestMacro.usd || 45.4;
+      const allocEntries = Object.keys(APP_DATA.allocation).map(k => {
+        const usdVal = APP_DATA.allocation[k] || 0;
+        return {
+          label: translateClass(k),
+          val: Math.round(DISPLAY_CURRENCY === 'UAH' ? usdVal * rate : usdVal),
+        };
+      }).filter(x => x.val > 0).sort((a, b) => b.val - a.val);
+
+      const allocSum = allocEntries.reduce((a, b) => a + b.val, 0);
+      const allocLabelsWithPct = allocEntries.map(x => {
+        const pct = allocSum > 0 ? ((x.val / allocSum) * 100).toFixed(1) : '0.0';
+        return `${x.label} (${pct}%)`;
+      });
+      const allocVals = allocEntries.map(x => x.val);
+
+      drawChart('allocChart', 'doughnut', {
+        labels: allocLabelsWithPct,
+        datasets: [{
+          data: allocVals,
+          backgroundColor: ['#64748b', '#a855f7', '#38bdf8', '#ec4899', '#f59e0b', '#10b981', '#14b8a6'],
+          borderWidth: 1,
+          borderColor: '#0b1120',
+        }],
+      }, { doughnutTotal: allocSum, showDoughnutPcts: true });
+
+      drawChart('passiveChart', 'bar', {
+        labels: APP_DATA.yearly.map(y => y.year),
+        datasets: [{
+          label: `Пасивний дохід (${DISPLAY_CURRENCY})`,
+          data: APP_DATA.yearly.map(y => Math.round(getVal(y, 'passive'))),
+          backgroundColor: '#f59e0b',
+          borderRadius: 6,
+        }],
+      });
+    }
+
+    function renderDailyAvgTable() {
+      if (!APP_DATA) return;
+      const year = document.getElementById('dailyAvgYearFilter').value;
+      const rows = (APP_DATA.dailyAverages || []).filter(d => d.year === year);
+      const tbody = document.getElementById('dailyAvgBody');
+
+      if (!rows.length) {
+        tbody.innerHTML = `<tr><td colspan="5" style="color:var(--muted);white-space:normal;">
+          Дані за ${year} рік почнуть автоматично накопичуватись із першого запису в «Щоденні витрати» за ${year} рік.
+        </td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = rows.slice().reverse().map(r => {
+        const total = DISPLAY_CURRENCY === 'UAH' ? r.totalUah : r.totalUsd;
+        const avgAct = DISPLAY_CURRENCY === 'UAH' ? r.avgActiveDayUah : r.avgActiveDayUsd;
+        const avgCal = DISPLAY_CURRENCY === 'UAH' ? r.avgCalendarDayUah : r.avgCalendarDayUsd;
+        return `
+          <tr>
+            <td><b>${monthNameFull(r.month)}</b></td>
+            <td class="neg">${fmtMoney(total)}</td>
+            <td>${r.daysWithEntries} із ${r.calendarDays} дн.</td>
+            <td><b>${fmtMoney(avgAct)}</b> / день</td>
+            <td style="color:var(--accent)"><b>${fmtMoney(avgCal)}</b> / день</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function drawChart(canvasId, type, data, opts) {
+      const el = document.getElementById(canvasId);
+      if (!el) return;
+      if (CHARTS[canvasId]) CHARTS[canvasId].destroy();
+      const cfg = opts || {};
+      const isStacked = !!cfg.isStacked;
+      const doughnutTotal = cfg.doughnutTotal || 0;
+      const expensePcts = cfg.expensePcts || null;
+
+      const customPlugins = [];
+
+      // Plugin 1: Draw % directly on doughnut slices (>= 3.5% so labels never overlap)
+      if (type === 'doughnut' && cfg.showDoughnutPcts && doughnutTotal > 0) {
+        customPlugins.push({
+          id: 'doughnutPercentLabels',
+          afterDatasetsDraw(chart) {
+            const { ctx } = chart;
+            const meta = chart.getDatasetMeta(0);
+            const vals = chart.data.datasets[0].data || [];
+            ctx.save();
+            ctx.font = '700 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            meta.data.forEach((arc, i) => {
+              const val = vals[i] || 0;
+              const pct = (val / doughnutTotal) * 100;
+              if (pct < 3.5 || arc.hidden) return;
+              const pos = arc.tooltipPosition();
+              const txt = pct >= 10 ? pct.toFixed(1) + '%' : pct.toFixed(1) + '%';
+              ctx.fillStyle = 'rgba(11, 17, 32, 0.65)';
+              const tw = ctx.measureText(txt).width;
+              ctx.beginPath();
+              ctx.roundRect(pos.x - tw / 2 - 4, pos.y - 9, tw + 8, 18, 4);
+              ctx.fill();
+              ctx.fillStyle = '#f8fafc';
+              ctx.fillText(txt, pos.x, pos.y);
+            });
+            ctx.restore();
+          }
+        });
+      }
+
+      // Plugin 2: Auto-fit Active/Passive % strictly inside bar width + Expense % cleanly above red bar
+      if ((expensePcts && expensePcts.length) || cfg.showIncomeSplit) {
+        customPlugins.push({
+          id: 'incomeAndExpensePctLabels',
+          afterDatasetsDraw(chart) {
+            const { ctx } = chart;
+            const fontFam = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+            function fitFont(text, maxW, startPx, minPx) {
+              let sz = startPx;
+              while (sz > minPx) {
+                ctx.font = `700 ${sz}px ${fontFam}`;
+                if (ctx.measureText(text).width <= maxW) break;
+                sz -= 0.5;
+              }
+              ctx.font = `700 ${sz}px ${fontFam}`;
+              return sz;
+            }
+
+            ctx.save();
+            ctx.textAlign = 'center';
+
+            // 2a. Income split % (Active vs Passive = 100%)
+            if (cfg.showIncomeSplit) {
+              const actMeta = chart.getDatasetMeta(0);
+              const pasMeta = chart.getDatasetMeta(1);
+              const actData = (chart.data.datasets[0] && chart.data.datasets[0].data) || [];
+              const pasData = (chart.data.datasets[1] && chart.data.datasets[1].data) || [];
+              const len = Math.max(actData.length, pasData.length);
+
+              for (let i = 0; i < len; i++) {
+                const aVal = (!actMeta || actMeta.hidden) ? 0 : (actData[i] || 0);
+                const pVal = (!pasMeta || pasMeta.hidden) ? 0 : (pasData[i] || 0);
+                const tot = aVal + pVal;
+                if (tot <= 0) continue;
+
+                const aPct = Math.round((aVal / tot) * 100);
+                const pPct = 100 - aPct;
+
+                // Active % strictly fitted inside green bar
+                if (aVal > 0 && actMeta && actMeta.data[i]) {
+                  const barA = actMeta.data[i];
+                  const hA = Math.abs(barA.base - barA.y);
+                  const wA = Math.max((barA.width || 22) - 4, 14);
+                  if (hA >= 16) {
+                    const txt = aPct + '%';
+                    fitFont(txt, wA, 10.5, 7.5);
+                    ctx.textBaseline = 'middle';
+                    ctx.fillStyle = '#ffffff';
+                    ctx.fillText(txt, barA.x, (barA.y + barA.base) / 2);
+                  }
+                }
+
+                // Passive % strictly fitted inside orange bar (if tall enough), or cleanly centered above it
+                if (pVal > 0 && pasMeta && pasMeta.data[i]) {
+                  const barP = pasMeta.data[i];
+                  const hP = Math.abs(barP.base - barP.y);
+                  const wP = Math.max((barP.width || 22) - 4, 14);
+                  const txt = pPct + '%';
+                  if (hP >= 17) {
+                    fitFont(txt, wP, 10, 7.5);
+                    ctx.textBaseline = 'middle';
+                    ctx.fillStyle = '#0b1120';
+                    ctx.fillText(txt, barP.x, (barP.y + barP.base) / 2);
+                  } else {
+                    fitFont(txt, wP + 4, 10, 8);
+                    ctx.textBaseline = 'bottom';
+                    ctx.fillStyle = '#fbbf24';
+                    ctx.fillText(txt, barP.x, barP.y - 3);
+                  }
+                }
+              }
+            }
+
+            // 2b. Expense % of Total Income fitted to red bar width right above bar
+            if (expensePcts && expensePcts.length) {
+              const expMeta = chart.getDatasetMeta(2);
+              if (expMeta && !expMeta.hidden) {
+                ctx.textBaseline = 'bottom';
+                expMeta.data.forEach((bar, i) => {
+                  const pct = expensePcts[i];
+                  const expVal = chart.data.datasets[2].data[i] || 0;
+                  if (pct === null || pct === undefined || expVal <= 0) return;
+                  const txt = pct + '%';
+                  const wE = Math.max((bar.width || 22) + 2, 16);
+                  fitFont(txt, wE, 10.5, 8);
+                  ctx.fillStyle = pct > 100 ? '#fb7185' : '#f8fafc';
+                  ctx.fillText(txt, bar.x, bar.y - 4);
+                });
+              }
+            }
+            ctx.restore();
+          }
+        });
+      }
+
+      const tooltipCfg = type === 'doughnut' ? {
+        callbacks: {
+          label: function (c) {
+            const val = c.parsed || 0;
+            return ` ${c.label}: ${fmtMoney(val)}`;
+          }
+        }
+      } : ((expensePcts || cfg.showIncomeSplit) ? {
+        callbacks: {
+          label: function (c) {
+            const val = c.parsed.y || 0;
+            const idx = c.dataIndex;
+            const aVal = (c.chart.data.datasets[0] && c.chart.data.datasets[0].data[idx]) || 0;
+            const pVal = (c.chart.data.datasets[1] && c.chart.data.datasets[1].data[idx]) || 0;
+            const totInc = aVal + pVal;
+            if ((c.datasetIndex === 0 || c.datasetIndex === 1) && totInc > 0) {
+              const share = Math.round((val / totInc) * 100);
+              return ` ${c.dataset.label}: ${fmtMoney(val)} (${share}% структури доходу)`;
+            }
+            if (c.datasetIndex === 2 && expensePcts) {
+              const pct = expensePcts[idx];
+              const pctTxt = pct !== null && pct !== undefined ? ` (${pct}% від доходу)` : '';
+              return ` ${c.dataset.label}: ${fmtMoney(val)}${pctTxt}`;
+            }
+            return ` ${c.dataset.label}: ${fmtMoney(val)}`;
+          }
+        }
+      } : {});
+
+      const ctx = el.getContext('2d');
+      CHARTS[canvasId] = new Chart(ctx, {
+        type: type,
+        data: (type === 'bar' && isStacked) ? Object.assign({}, data, { datasets: data.datasets.map(ds => Object.assign({ barPercentage: 0.86, categoryPercentage: 0.80 }, ds)) }) : data,
+        plugins: customPlugins,
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          layout: { padding: { top: 10, right: 14 } },
+          plugins: {
+            legend: { align: (type === 'bar' && isStacked) ? 'start' : 'center', labels: { color: '#cbd5e1', font: { size: 11.5 }, boxWidth: 12, padding: 10 } },
+            tooltip: tooltipCfg,
+          },
+          scales: type === 'doughnut' ? {} : {
+            x: { stacked: isStacked, ticks: { color: '#94a3b8', font: { size: 11 } }, grid: { color: '#1e293b' } },
+            y: {
+              stacked: isStacked,
+              grace: expensePcts ? '12%' : '0%',
+              ticks: { color: '#94a3b8', font: { size: 11 } },
+              grid: { color: '#1e293b' }
+            },
+          },
+        },
+      });
+    }
+
+    function renderAssets() {
+      const tbody = document.getElementById('assetsTableBody');
+      let sumUsd = 0, sumInv = 0, sumGross = 0, sumNetProfit = 0;
+
+      tbody.innerHTML = APP_DATA.assets.map(a => {
+        sumUsd += a.currentUsd || 0;
+        sumInv += a.investedUsd || 0;
+        sumGross += a.incomeUsd || 0;
+        const showNet = a.investedUsd > 0 || a.incomeUsd > 0 || a.expenseUsd > 0;
+        if (showNet) sumNetProfit += a.netProfitUsd || 0;
+        return `
+          <tr>
+            <td><b>${a.name}</b><br><span style="color:var(--muted);font-size:12px;">${a.id} · ${a.status}</span></td>
+            <td>${translateClass(a.assetClass)}</td>
+            <td>${Math.round(a.currentBalance).toLocaleString('uk-UA')} ${a.currency}</td>
+            <td><b style="font-size:15.5px;">${fmtUsd(a.currentUsd)}</b></td>
+            <td>${a.investedUsd > 0 ? fmtUsd(a.investedUsd) : '—'}</td>
+            <td class="pos">${a.incomeUsd > 0 ? fmtUsd(a.incomeUsd) : '—'}</td>
+            <td class="${a.netProfitUsd >= 0 ? 'pos' : 'neg'}"><b>${showNet ? fmtUsd(a.netProfitUsd) : '—'}</b></td>
+            <td><b>${a.investedUsd > 0 ? a.paybackPct.toFixed(1) + '%' : '—'}</b></td>
+          </tr>
+        `;
+      }).join('');
+
+      document.getElementById('assetsTableFoot').innerHTML = `
+        <tr>
+          <td colspan="3">РАЗОМ ПО ПОРТФЕЛЮ</td>
+          <td style="font-size:15.5px;color:var(--accent)">${fmtUsd(sumUsd)}</td>
+          <td>${fmtUsd(sumInv)}</td>
+          <td class="pos">${fmtUsd(sumGross)}</td>
+          <td class="${sumNetProfit >= 0 ? 'pos' : 'neg'}">${fmtUsd(sumNetProfit)}</td>
+          <td>${sumInv > 0 ? (sumGross / sumInv * 100).toFixed(1) + '%' : '—'}</td>
+        </tr>
+      `;
+
+      // Mobile card view for phones (no horizontal scrolling needed!)
+      const mobEl = document.getElementById('assetsMobileList');
+      if (mobEl) {
+        const summaryCard = `
+          <div class="asset-m-card" style="border-color:rgba(56,189,248,0.45);background:rgba(56,189,248,0.08);">
+            <div class="asset-m-top">
+              <span class="asset-m-name">РАЗОМ ПО ПОРТФЕЛЮ</span>
+              <span class="asset-m-usd">${fmtUsd(sumUsd)}</span>
+            </div>
+            <div class="asset-m-metrics">
+              <div>Вкладено: <b>${fmtUsd(sumInv)}</b></div>
+              <div>Дохід: <b class="pos">${fmtUsd(sumGross)}</b></div>
+              <div>Чистий: <b class="${sumNetProfit >= 0 ? 'pos' : 'neg'}">${fmtUsd(sumNetProfit)}</b></div>
+              <div>Окупність: <b>${sumInv > 0 ? (sumGross / sumInv * 100).toFixed(1) + '%' : '—'}</b></div>
+            </div>
+          </div>
+        `;
+        const itemCards = APP_DATA.assets.map(a => {
+          const showNet = a.investedUsd > 0 || a.incomeUsd > 0 || a.expenseUsd > 0;
+          const metricsHtml = showNet ? `
+            <div class="asset-m-metrics">
+              <div>Вкладено: <b>${a.investedUsd > 0 ? fmtUsd(a.investedUsd) : '—'}</b></div>
+              <div>Дохід: <b class="pos">${a.incomeUsd > 0 ? fmtUsd(a.incomeUsd) : '—'}</b></div>
+              <div>Чистий: <b class="${a.netProfitUsd >= 0 ? 'pos' : 'neg'}">${fmtUsd(a.netProfitUsd)}</b></div>
+              <div>Окупність: <b>${a.investedUsd > 0 ? a.paybackPct.toFixed(1) + '%' : '—'}</b></div>
+            </div>
+          ` : '';
+          return `
+            <div class="asset-m-card">
+              <div class="asset-m-top">
+                <span class="asset-m-name">${a.name}</span>
+                <span class="asset-m-usd">${fmtUsd(a.currentUsd)}</span>
+              </div>
+              <div class="asset-m-sub">${translateClass(a.assetClass)} · ${Math.round(a.currentBalance).toLocaleString('uk-UA')} ${a.currency}</div>
+              ${metricsHtml}
+            </div>
+          `;
+        }).join('');
+        mobEl.innerHTML = summaryCard + itemCards;
+      }
+    }
+
+    function renderRentMatrix() {
+      if (!APP_DATA) return;
+      const year = document.getElementById('rentMatrixYear').value;
+      const rentAssets = APP_DATA.assets.filter(a =>
+        a.assetClass === 'Real Estate' && (a.status.toLowerCase().includes('оренд') || a.incomeUsd > 0)
+      );
+
+      const map = {};
+      APP_DATA.assetFlows.forEach(f => {
+        if (f.year === year && f.flowType.toLowerCase().includes('оренд') && f.amount > 0) {
+          const m = f.period.slice(5, 7);
+          const key = f.assetId + '|' + m;
+          map[key] = (map[key] || 0) + (RENT_CURRENCY === 'UAH' ? f.uahEq : f.usdEq);
+        }
+      });
+
+      const months = ['01','02','03','04','05','06','07','08','09','10','11','12'];
+      document.getElementById('rentMatrixBody').innerHTML = rentAssets.map(a => {
+        let rowSum = 0;
+        const cells = months.map(m => {
+          const val = map[a.id + '|' + m] || 0;
+          rowSum += val;
+          return val > 0
+            ? `<td class="rent-ok">${fmtMoney(val, RENT_CURRENCY)}</td>`
+            : `<td class="rent-miss">—</td>`;
+        }).join('');
+        return `<tr><td>${a.name}</td>${cells}<td><b>${fmtMoney(rowSum, RENT_CURRENCY)}</b></td></tr>`;
+      }).join('') || '<tr><td colspan="14" style="color:var(--muted)">Немає даних по оренді за обраний рік.</td></tr>';
+    }
+
+    function renderBulkSnapshot() {
+      const container = document.getElementById('bulkSnapshotList');
+      container.innerHTML = APP_DATA.assets.map(a => `
+        <div class="bulk-row" data-id="${a.id}" data-cur="${a.currency}">
+          <div>
+            <b>${a.name}</b>
+            <div style="font-size:12px;color:var(--muted);">${translateClass(a.assetClass)}</div>
+          </div>
+          <input type="number" class="bulk-val" value="${a.currentBalance}" inputmode="decimal" />
+          <div style="text-align:center;font-weight:600;color:var(--accent);">${a.currency}</div>
+        </div>
+      `).join('');
+    }
+
+    function submitBulkSnapshot() {
+      const period = document.getElementById('bulkPeriod').value;
+      const items = [];
+      document.querySelectorAll('.bulk-row').forEach(row => {
+        items.push({
+          assetId: row.dataset.id,
+          currency: row.dataset.cur,
+          balance: row.querySelector('.bulk-val').value,
+        });
+      });
+      showToast('Зберігаю зріз по всіх активах...');
+      google.script.run
+        .withSuccessHandler(res => { showToast(res.message); loadData(); })
+        .withFailureHandler(err => showToast(err.message || String(err), true))
+        .saveBulkNetWorthSnapshot({ period: period, items: items });
+    }
+
+    function renderSearch() {
+      if (!APP_DATA) return;
+      const q = (document.getElementById('searchQuery').value || '').toLowerCase().trim();
+      const src = document.getElementById('searchSource').value;
+      const combined = [];
+
+      if (src === 'all' || src === 'daily') {
+        APP_DATA.dailyLog.forEach(d => {
+          const isInc = d.type === 'Дохід';
+          combined.push({
+            date: d.date, source: isInc ? '🎁 Разовий дохід' : 'Щоденні', label: d.category,
+            amountText: (isInc ? '+' : '') + fmtUah(d.amountUah),
+            usdVal: d.amountUah / (APP_DATA.latestMacro.usd || 45.4),
+            note: d.note,
+          });
+        });
+      }
+      if (src === 'all' || src === 'assets') {
+        APP_DATA.assetFlows.forEach(f => {
+          const mNum = parseInt(f.period.slice(5, 7), 10);
+          combined.push({
+            date: `${monthNameFull(mNum)} ${f.year}`, source: f.flowType, label: f.assetName,
+            amountText: `${Math.round(f.amount).toLocaleString('uk-UA')} ${f.currency} (${fmtUsd(f.usdEq)})`,
+            usdVal: f.usdEq, note: f.note,
+          });
+        });
+      }
+
+      const filtered = combined.filter(item => {
+        if (!q) return true;
+        return item.date.toLowerCase().includes(q) || item.source.toLowerCase().includes(q) ||
+               item.label.toLowerCase().includes(q) || item.note.toLowerCase().includes(q);
+      });
+      const sumUsd = filtered.reduce((acc, x) => acc + (x.usdVal || 0), 0);
+      document.getElementById('searchSummary').textContent =
+        `Знайдено записів: ${filtered.length} · Сумарний еквівалент: ${fmtUsd(sumUsd)}`;
+      document.getElementById('searchTableBody').innerHTML = filtered.slice(0, 100).map(it => `
+        <tr>
+          <td>${it.date}</td><td>${it.source}</td><td><b>${it.label}</b></td>
+          <td>${it.amountText}</td><td style="color:var(--muted)">${it.note}</td>
+        </tr>
+      `).join('');
+    }
+
+    function submitDailyExpense() {
+      const payload = {
+        date: document.getElementById('deDate').value,
+        type: 'Витрата',
+        amount: document.getElementById('deAmount').value,
+        category: document.getElementById('deCategory').value || 'Щоденні',
+        note: document.getElementById('deNote').value || '',
+      };
+      google.script.run
+        .withSuccessHandler(res => {
+          showToast(res.message);
+          document.getElementById('deAmount').value = '';
+          document.getElementById('deNote').value = '';
+          loadData();
+        })
+        .withFailureHandler(err => showToast(err.message || String(err), true))
+        .addDailyExpense(payload);
+    }
+
+    function submitAssetFlow() {
+      const payload = {
+        period: document.getElementById('afPeriod').value,
+        assetId: document.getElementById('afAsset').value,
+        flowType: document.getElementById('afType').value,
+        amount: document.getElementById('afAmount').value,
+        currency: document.getElementById('afCurrency').value,
+        note: document.getElementById('afNote').value,
+      };
+      google.script.run
+        .withSuccessHandler(res => {
+          showToast(res.message);
+          document.getElementById('afAmount').value = '';
+          document.getElementById('afNote').value = '';
+          loadData();
+        })
+        .withFailureHandler(err => showToast(err.message || String(err), true))
+        .addAssetCashflow(payload);
+    }
+
+    function submitMonthlyIncome() {
+      const payload = {
+        period: document.getElementById('miPeriod').value,
+        incomeUah: document.getElementById('miAmount').value,
+      };
+      google.script.run
+        .withSuccessHandler(res => {
+          showToast(res.message);
+          document.getElementById('miAmount').value = '';
+          loadData();
+        })
+        .withFailureHandler(err => showToast(err.message || String(err), true))
+        .upsertMonthlyIncome(payload);
+    }
+
+    function submitExtraIncome() {
+      const payload = {
+        period: document.getElementById('eiPeriod').value,
+        amount: document.getElementById('eiAmount').value,
+        currency: document.getElementById('eiCurrency').value,
+        note: document.getElementById('eiNote').value,
+      };
+      google.script.run
+        .withSuccessHandler(res => {
+          showToast(res.message);
+          document.getElementById('eiAmount').value = '';
+          document.getElementById('eiNote').value = '';
+          loadData();
+        })
+        .withFailureHandler(err => showToast(err.message || String(err), true))
+        .addExtraIncome(payload);
+    }
+
+    function submitNewAsset() {
+      const payload = {
+        id: document.getElementById('naId').value,
+        name: document.getElementById('naName').value,
+        assetClass: document.getElementById('naClass').value,
+        liquidity: document.getElementById('naLiq').value,
+        currency: document.getElementById('naCur').value,
+        investedUsd: document.getElementById('naInv').value,
+      };
+      google.script.run
+        .withSuccessHandler(res => {
+          showToast(res.message);
+          document.getElementById('naId').value = '';
+          document.getElementById('naName').value = '';
+          loadData();
+        })
+        .withFailureHandler(err => showToast(err.message || String(err), true))
+        .addNewAsset(payload);
+    }
+
+    function submitInflation() {
+      const payload = {
+        period: document.getElementById('infPeriod').value,
+        uahPct: document.getElementById('infUah').value,
+        usdPct: document.getElementById('infUsd').value,
+      };
+      google.script.run
+        .withSuccessHandler(res => {
+          showToast(res.message);
+          document.getElementById('infUah').value = '';
+          document.getElementById('infUsd').value = '';
+          loadData();
+        })
+        .withFailureHandler(err => showToast(err.message || String(err), true))
+        .updateMonthlyInflation(payload);
+    }
+
+    function syncRates() {
+      showToast('Оновлюю курс продажу Monobank...');
+      google.script.run
+        .withSuccessHandler(res => {
+          showToast(`Курс оновлено (${res.period}): USD ${res.usdSell} · EUR ${res.eurSell}`);
+          loadData();
+        })
+        .withFailureHandler(err => showToast(err.message || String(err), true))
+        .syncMonobankRates();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => { const c = getApiConfig(); if (!c.url || !c.pin) { openLockScreen(); } else { loadData(); } });
+  </script>
+</body>
+</html>
