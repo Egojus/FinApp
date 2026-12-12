@@ -1279,7 +1279,8 @@
         months: cnt,
         inc: inc,
         exp: exp,
-        saved: inc - exp,
+        totalInc: inc + pass,
+        saved: (inc + pass) - exp,
         pass: pass,
         avgExp: cnt > 0 ? exp / cnt : 0,
         avgExpUsd: cnt > 0 ? expUsd / cnt : 0,
@@ -1337,7 +1338,7 @@
 
       const runwayCurr = (liqUsd > 0 && curr.avgExpUsd > 0) ? (liqUsd / curr.avgExpUsd) : null;
       const runwayPrev = (liqUsd > 0 && prev && prev.avgExpUsd > 0) ? (liqUsd / prev.avgExpUsd) : null;
-      const savingsRate = curr.inc > 0 ? (curr.saved / curr.inc) * 100 : 0;
+      const savingsRate = curr.totalInc > 0 ? (curr.saved / curr.totalInc) * 100 : 0;
 
       document.getElementById('kpiGrid').innerHTML = `
         <div class="card kpi-card">
@@ -1493,7 +1494,7 @@
         const pass = getVal(m, 'passive');
         const totalInc = inc + pass;
         const exp = getVal(m, 'exp');
-        const sav = inc - exp;
+        const sav = totalInc - exp;
         const cov = m.expUsd > 0 ? (m.passiveUsd / m.expUsd) * 100 : 0;
         const label = isMultiYear ? `${monthNameFull(m.month)} ${m.year}` : monthNameFull(m.month);
         return `
