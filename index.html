@@ -610,7 +610,7 @@
                 <th>Оцінка (USD)</th>
                 <th>Вкладено (USD)</th>
                 <th>Дохід (вал)</th>
-                <th title="Реально зароблений дохід (оренда / дивіденди) мінус витрати по активу">Чистий дохід</th>
+                <th title="Нерухомість: оренда − вкладено; Депозити/ОВДП/Інжур: отримані відсотки/дивіденди">Чистий дохід</th>
                 <th>Окупність</th>
               </tr>
             </thead>
@@ -1930,7 +1930,7 @@
         sumUsd += a.currentUsd || 0;
         sumInv += a.investedUsd || 0;
         sumGross += a.incomeUsd || 0;
-        const showNet = a.incomeUsd > 0 || a.expenseUsd > 0;
+        const showNet = (a.assetClass === 'Real Estate' && a.investedUsd > 0) || a.incomeUsd > 0 || a.expenseUsd > 0;
         if (showNet) sumNetProfit += a.netProfitUsd || 0;
         return `
           <tr>
@@ -1975,7 +1975,7 @@
           </div>
         `;
         const itemCards = APP_DATA.assets.map(a => {
-          const showNet = a.incomeUsd > 0 || a.expenseUsd > 0;
+          const showNet = (a.assetClass === 'Real Estate' && a.investedUsd > 0) || a.incomeUsd > 0 || a.expenseUsd > 0;
           const metricsHtml = (a.investedUsd > 0 || showNet) ? `
             <div class="asset-m-metrics">
               <div>Вкладено: <b>${a.investedUsd > 0 ? fmtUsd(a.investedUsd) : '—'}</b></div>
