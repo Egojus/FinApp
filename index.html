@@ -610,7 +610,7 @@
                 <th>Оцінка (USD)</th>
                 <th>Вкладено (USD)</th>
                 <th>Дохід (вал)</th>
-                <th>Чистий дохід</th>
+                <th title="(Поточна оцінка − Вкладено) + Дивіденди/Оренда">Чистий дохід</th>
                 <th>Окупність</th>
               </tr>
             </thead>
@@ -652,11 +652,12 @@
           </div>
           <div>
             <label>Валюта</label>
-            <select id="naCur"><option>USD</option><option>UAH</option><option>EUR</option></select>
+            <select id="naCur" onchange="updateNewAssetCurrencyLabel()"><option>USD</option><option>UAH</option><option>EUR</option></select>
           </div>
           <div>
-            <label>Вкладено (USD)</label>
-            <input type="number" id="naInv" value="0" />
+            <label id="naInvLabel">Вкладено (USD)</label>
+            <input type="number" id="naInv" value="0" oninput="updateNewAssetCurrencyLabel()" />
+            <div id="naInvHint" style="font-size:11.5px;color:var(--muted);margin-top:3px;"></div>
           </div>
         </div>
         <button class="btn" style="width:100%;max-width:240px;" onclick="submitNewAsset()">Створити актив</button>
@@ -2178,6 +2179,30 @@
         .addExtraIncome(payload);
     }
 
+    function updateNewAssetCurrencyLabel() {
+      const curEl = document.getElementById('naCur');
+      const lblEl = document.getElementById('naInvLabel');
+      const invEl = document.getElementById('naInv');
+      const hintEl = document.getElementById('naInvHint');
+      if (!curEl || !lblEl) return;
+      const cur = curEl.value || 'USD';
+      lblEl.textContent = `Вкладено (${cur})`;
+      const val = parseFloat(invEl ? invEl.value : '0') || 0;
+      if (!hintEl) return;
+      if (val <= 0) {
+        hintEl.textContent = '';
+        return;
+      }
+      const rateUsd = (APP_DATA && APP_DATA.latestMacro && APP_DATA.latestMacro.rateUsd) ? APP_DATA.latestMacro.rateUsd : 41.5;
+      const rateEur = (APP_DATA && APP_DATA.latestMacro && APP_DATA.latestMacro.rateEur) ? APP_DATA.latestMacro.rateEur : 44.5;
+      let usdEq = val;
+      if (cur === 'UAH') usdEq = val / rateUsd;
+      else if (cur === 'EUR') usdEq = (val * rateEur) / rateUsd;
+      hintEl.textContent = cur === 'USD'
+        ? 'Одразу додасться в поточний зріз активів'
+        : `≈ ${fmtUsd(usdEq)} (конвертується автоматично + додасться в зріз)`;
+    }
+
     function submitNewAsset() {
       const payload = {
         id: document.getElementById('naId').value,
@@ -2185,13 +2210,16 @@
         assetClass: document.getElementById('naClass').value,
         liquidity: document.getElementById('naLiq').value,
         currency: document.getElementById('naCur').value,
-        investedUsd: document.getElementById('naInv').value,
+        investedAmount: document.getElementById('naInv').value,
+        addToSnapshot: true,
       };
       google.script.run
         .withSuccessHandler(res => {
           showToast(res.message);
           document.getElementById('naId').value = '';
           document.getElementById('naName').value = '';
+          document.getElementById('naInv').value = '0';
+          updateNewAssetCurrencyLabel();
           loadData();
         })
         .withFailureHandler(err => showToast(err.message || String(err), true))
