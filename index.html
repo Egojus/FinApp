@@ -1922,6 +1922,11 @@
       });
     }
 
+    function isRealEstateClass(cls) {
+      const c = String(cls || '').trim().toLowerCase();
+      return c === 'real estate' || c.includes('нерухом') || c.includes('недвиж');
+    }
+
     function renderAssets() {
       const tbody = document.getElementById('assetsTableBody');
       let sumUsd = 0, sumInv = 0, sumGross = 0, sumNetProfit = 0;
@@ -1930,7 +1935,7 @@
         sumUsd += a.currentUsd || 0;
         sumInv += a.investedUsd || 0;
         sumGross += a.incomeUsd || 0;
-        const showNet = (a.assetClass === 'Real Estate' && a.investedUsd > 0) || a.incomeUsd > 0 || a.expenseUsd > 0;
+        const showNet = (isRealEstateClass(a.assetClass) && a.investedUsd > 0) || a.incomeUsd > 0 || a.expenseUsd > 0;
         if (showNet) sumNetProfit += a.netProfitUsd || 0;
         return `
           <tr>
@@ -1975,7 +1980,7 @@
           </div>
         `;
         const itemCards = APP_DATA.assets.map(a => {
-          const showNet = (a.assetClass === 'Real Estate' && a.investedUsd > 0) || a.incomeUsd > 0 || a.expenseUsd > 0;
+          const showNet = (isRealEstateClass(a.assetClass) && a.investedUsd > 0) || a.incomeUsd > 0 || a.expenseUsd > 0;
           const metricsHtml = (a.investedUsd > 0 || showNet) ? `
             <div class="asset-m-metrics">
               <div>Вкладено: <b>${a.investedUsd > 0 ? fmtUsd(a.investedUsd) : '—'}</b></div>
@@ -2003,7 +2008,7 @@
       if (!APP_DATA) return;
       const year = document.getElementById('rentMatrixYear').value;
       const rentAssets = APP_DATA.assets.filter(a =>
-        a.assetClass === 'Real Estate' && (a.status.toLowerCase().includes('оренд') || a.incomeUsd > 0)
+        isRealEstateClass(a.assetClass) && (a.status.toLowerCase().includes('оренд') || a.incomeUsd > 0)
       );
 
       const map = {};
